@@ -2,3 +2,10 @@
 [build]
   command = "rm -rf _site && mkdir _site && cp -r *.html *.css *.js fonts images _site/"
   publish = "_site"
+
+# Netlify 附的網址一律轉到正式網域
+[[redirects]]
+  from = "https://pharmacisthsien.netlify.app/*"
+  to = "https://www.pharmacisthsien.com/:splat"
+  status = 301
+  force = true
